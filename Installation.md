@@ -1,6 +1,6 @@
 ## Prerequisites
 - Java 25 or higher
-- Paper 1.21.11
+- Paper 1.21.11 or newer
 
 
 ## Installation
