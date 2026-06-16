@@ -1,5 +1,5 @@
 ## Prerequisites
-- Java 21 or higher
+- Java 25 or higher
 - Paper 1.21.11
 
 
